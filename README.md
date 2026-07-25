@@ -72,7 +72,7 @@ git clone https://github.com/Sourabh-prajapat25/take-home-assignment-task-api/
 Navigate to the project
 
 ```bash
-cd Take-Home-Assignment-The-Untested-API/task-api
+cd take-home-assignment-task-api\task-api
 ```
 
 Install dependencies
