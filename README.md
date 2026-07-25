@@ -66,7 +66,7 @@ Take-Home-Assignment-The-Untested-API/
 Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Sourabh-prajapat25/take-home-assignment-task-api/
 ```
 
 Navigate to the project
